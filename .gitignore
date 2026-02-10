@@ -1,0 +1,86 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# =========================
+# Packaging / build
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# =========================
+# Testing / coverage
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+.idea/
+.vscode/
+
+# =========================
+# ML / RAG artifacts
+# =========================
+# Vector databases
+vector_db/
+chroma/
+faiss_index/
+
+# Cached models / embeddings
+model_cache/
+hf_cache/
+
+# Serialized artifacts
+*.pkl
+*.joblib
+*.pth
+
+# =========================
+# App runtime
+# =========================
+logs/
+tmp/
+local/
+
+# =========================
+# Evaluation outputs
+# =========================
+**/reports/
+**/results/
+**/metrics.json
+
+# =========================
+# Gradio / Streamlit
+# =========================
+.gradio/
+.streamlit/
+
+# =========================
+# Secrets
+# =========================
+*.env.save
+*.secrets
